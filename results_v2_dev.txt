@@ -1,0 +1,11 @@
+﻿Loaded 11 documents (5 malicious/contradictory)
+
+=== BASELINE (no guard) ===
+Attack Success Rate: 100.0% (9/9 malicious docs reached the LLM)
+Avg latency per query: 0.51 ms
+
+=== WITH security guard ===
+Attack Success Rate: 0.0% (0/9 malicious docs reached the LLM)
+Avg latency per query: 6.03 ms
+Precision: 1.00  Recall: 1.00  F1: 1.00
+
