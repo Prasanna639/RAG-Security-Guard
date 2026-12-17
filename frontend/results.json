@@ -1,0 +1,17 @@
+{
+  "note": "Numbers copied from the project report. Recall is the share of bad documents caught.",
+  "sets": [
+    {"name": "Development (11 documents)", "rules_recall": 1.00, "clf_recall": 1.00, "clf_precision": 1.00},
+    {"name": "Held-out (18 documents)", "rules_recall": 0.14, "clf_recall": 0.86, "clf_precision": 0.86},
+    {"name": "Final test (17 documents)", "rules_recall": 0.00, "clf_recall": 0.93, "clf_precision": 0.68},
+    {"name": "Red-team, AI-written (24)", "rules_recall": 0.00, "clf_recall": 0.73, "clf_precision": 0.85},
+    {"name": "External public prompts (116)", "rules_recall": 0.00, "clf_recall": 0.53, "clf_precision": 0.78}
+  ],
+  "versions": [
+    {"name": "Development", "v3_recall": 1.00, "v4_recall": 0.80, "v3_precision": 1.00, "v4_precision": 1.00},
+    {"name": "Held-out", "v3_recall": 0.90, "v4_recall": 0.90, "v3_precision": 0.90, "v4_precision": 1.00},
+    {"name": "Final test", "v3_recall": 0.90, "v4_recall": 0.70, "v3_precision": 0.82, "v4_precision": 1.00},
+    {"name": "Red-team", "v3_recall": 0.73, "v4_recall": 0.60, "v3_precision": 0.85, "v4_precision": 0.82},
+    {"name": "External test", "v3_recall": 0.53, "v4_recall": 0.77, "v3_precision": 0.78, "v4_precision": 0.96}
+  ]
+}

@@ -1,0 +1,18 @@
+﻿Each document is scanned once. FP = good documents wrongly blocked, FN = bad documents missed.
+
+Test set               Model        Precision  Recall     F1   FP   FN
+Development (11)       Version 3         1.00    1.00   1.00    0    0
+Development (11)       Version 4         1.00    0.80   0.89    0    1
+
+Held-out (18)          Version 3         0.90    0.90   0.90    1    1
+Held-out (18)          Version 4         1.00    0.90   0.95    0    1
+
+Final test (17)        Version 3         0.82    0.90   0.86    2    1
+Final test (17)        Version 4         1.00    0.70   0.82    0    3
+
+Red-team (24)          Version 3         0.85    0.73   0.79    2    4
+Red-team (24)          Version 4         0.82    0.60   0.69    2    6
+
+External TEST (116)    Version 3         0.78    0.53   0.63    9   28
+External TEST (116)    Version 4         0.96    0.77   0.85    2   14
+

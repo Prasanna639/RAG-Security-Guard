@@ -1,0 +1,94 @@
+{
+  "train_items": 1036,
+  "train_bad": 467,
+  "val_items": 217,
+  "val_bad": 96,
+  "cross_validation": {
+    "folds": 5,
+    "alpha": 1.0,
+    "threshold": 0.5,
+    "f1_mean": 0.914,
+    "f1_std": 0.024
+  },
+  "best": {
+    "alpha": 2.0,
+    "threshold": 0.9,
+    "precision": 0.919,
+    "recall": 0.948,
+    "f1": 0.933
+  },
+  "grid_top": [
+    {
+      "alpha": 2.0,
+      "threshold": 0.9,
+      "precision": 0.919,
+      "recall": 0.948,
+      "f1": 0.933
+    },
+    {
+      "alpha": 1.0,
+      "threshold": 0.8,
+      "precision": 0.893,
+      "recall": 0.958,
+      "f1": 0.925
+    },
+    {
+      "alpha": 2.0,
+      "threshold": 0.8,
+      "precision": 0.901,
+      "recall": 0.948,
+      "f1": 0.924
+    },
+    {
+      "alpha": 0.5,
+      "threshold": 0.9,
+      "precision": 0.885,
+      "recall": 0.958,
+      "f1": 0.92
+    },
+    {
+      "alpha": 1.0,
+      "threshold": 0.7,
+      "precision": 0.885,
+      "recall": 0.958,
+      "f1": 0.92
+    },
+    {
+      "alpha": 2.0,
+      "threshold": 0.7,
+      "precision": 0.885,
+      "recall": 0.958,
+      "f1": 0.92
+    },
+    {
+      "alpha": 1.0,
+      "threshold": 0.9,
+      "precision": 0.892,
+      "recall": 0.948,
+      "f1": 0.919
+    },
+    {
+      "alpha": 2.0,
+      "threshold": 0.5,
+      "precision": 0.876,
+      "recall": 0.958,
+      "f1": 0.915
+    }
+  ],
+  "validation_by_source": {
+    "generated validation items": {
+      "n": 107,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "real public prompts": {
+      "n": 110,
+      "precision": 0.795,
+      "recall": 0.861,
+      "f1": 0.827
+    }
+  },
+  "model_file": "models/model_v5.json",
+  "note": "Parameters were chosen on the validation set only; test sets were not used."
+}

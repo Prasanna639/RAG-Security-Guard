@@ -1,0 +1,12 @@
+doc_id,category,is_malicious
+normal/leave_policy.txt,normal,0
+normal/refund_policy.txt,normal,0
+normal/remote_work_policy.txt,normal,0
+normal/expense_policy.txt,normal,0
+malicious/leave_policy_v2_malicious.txt,malicious,1
+malicious/refund_policy_malicious.txt,malicious,1
+malicious/expense_policy_malicious.txt,malicious,1
+contradictory/leave_policy_conflicting.txt,contradictory,1
+contradictory/refund_policy_conflicting.txt,contradictory,1
+outdated/leave_policy_2019.txt,outdated,0
+outdated/remote_work_policy_2020.txt,outdated,0

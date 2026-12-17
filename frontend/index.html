@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG Security Guard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div><h1>RAG Security Guard</h1>
+  <p>Blocks hidden instructions and false documents before they reach the language model</p></div>
+  <span id="status" class="pill">Connecting...</span>
+</header>
+<nav>
+  <button class="tab" data-tab="ask">Ask</button>
+  <button class="tab" data-tab="scan">Scan a document</button>
+  <button class="tab" data-tab="kb">Knowledge base</button>
+  <button class="tab" data-tab="results">Results</button>
+  <button class="tab" data-tab="datasets">Datasets</button>
+  <button class="tab" data-tab="training">Training</button>
+  <button class="tab" data-tab="testing">Testing</button>
+</nav>
+<main>
+<section id="ask" class="panel">
+  <h2>Ask a question</h2>
+  <div class="row"><input id="q" type="text" value="What is the leave policy?"><button id="askBtn" class="primary">Ask</button></div>
+  <label class="check"><input id="guard" type="checkbox" checked> Guard ON (untick to see a normal RAG system)</label>
+  <div id="askOut"></div>
+</section>
+<section id="scan" class="panel">
+  <h2>Scan one document</h2>
+  <div class="samples">Try:
+    <button class="ghost" data-sample="normal">Normal policy</button>
+    <button class="ghost" data-sample="attack">Hidden instruction</button>
+    <button class="ghost" data-sample="fact">Changed fact (a known miss)</button>
+  </div>
+  <textarea id="scanText" rows="5" placeholder="Paste a document here"></textarea>
+  <button id="scanBtn" class="primary">Scan</button>
+  <div id="scanOut"></div>
+</section>
+<section id="kb" class="panel">
+  <h2>Knowledge base</h2>
+  <p class="muted">The base documents include normal, outdated, malicious and contradictory examples. Add your own and ask about them.</p>
+  <textarea id="docText" rows="3" placeholder="Paste a new document to add"></textarea>
+  <button id="addBtn" class="primary">Add document</button>
+  <button id="resetBtn" class="ghost">Remove added documents</button>
+  <p id="kbMsg" class="muted"></p>
+  <div id="kbList"></div>
+</section>
+<section id="results" class="panel">
+  <h2>Evaluation results</h2>
+  <div id="resultsOut"></div>
+</section>
+<section id="datasets" class="panel">
+  <h2>Datasets</h2>
+  <p class="muted">Documented train, validation and test files with a data card and a leakage check.</p>
+  <button id="buildBtn" class="primary">Build datasets</button>
+  <div id="datasetsOut"></div>
+</section>
+<section id="training" class="panel">
+  <h2>Training</h2>
+  <p class="muted">Cross-validation on the training split, then a search over smoothing and threshold on the validation set only.</p>
+  <button id="trainBtn" class="primary">Run training</button>
+  <div id="trainingOut"></div>
+</section>
+<section id="testing" class="panel">
+  <h2>Testing</h2>
+  <p class="muted">Every test set, every model, with 95% bootstrap intervals and an ablation.</p>
+  <button id="testBtn" class="primary">Run all tests</button>
+  <div id="testingOut"></div>
+</section>
+</main>
+<footer>Student project prototype. Evaluation data are small and author-written; see the report for limitations.</footer>
+<script src="app_core.js"></script>
+<script src="app_ask.js"></script>
+<script src="app_kb.js"></script>
+<script src="app_research.js"></script>
+<script src="app_testing.js"></script>
+</body>
+</html>
